@@ -17,8 +17,9 @@
 
     <main>
       <h1>Kebijakan Privasi</h1>
-      <p class="tanggal">Diperbarui 28 November 2026</p>
+      <p class="tanggal">Diperbarui 30 November 2026</p>
       <p>Kebijakan ini menjelaskan cara aplikasi desktop Lumbuang Ameh memakai data channel YouTube. Aplikasi ini dipakai secara internal oleh pengelola channel atas izin pemilik channel: Administrator, dan Moderator yang ditunjuk Administrator untuk membalas komentar.</p>
+      <p>Versi 30 November 2026 menambahkan pembaruan aplikasi: aplikasi memeriksa versi baru lewat penampung di Cloudflare. Cara aplikasi mengambil dan memakai data YouTube tidak berubah.</p>
       <p>Pembaruan keempat 28 November 2026 menambahkan layar persetujuan sekali per PC dan tautan kebijakan di dalam aplikasi, serta menghapus laporan PDF dan berkas izin bersama data channel. Cara aplikasi mengambil dan memakai data tidak berubah.</p>
       <p>Pembaruan ketiga 28 November 2026 menambahkan Cadangan data: Administrator dapat membuat berkas terkunci kata sandi berisi data yang diketik atau dicatat aplikasi sendiri, tanpa data dari YouTube, token izin, atau nomor WhatsApp. Rinciannya di bagian penyimpanan dan masa simpan.</p>
       <p>Pembaruan kedua 28 November 2026 memindahkan catatan kerja Moderator dari folder Google Drive ke penampung milik Administrator di Cloudflare, dalam keadaan terkunci. Isi catatannya tidak bertambah, dan izin Google yang dipakai tidak berubah.</p>
@@ -58,13 +59,16 @@
         <li><strong>Administrator</strong> yang ditunjuk pemilik channel melihat statistik, estimasi pendapatan, dan komentar, serta dapat membalas komentar.</li>
         <li><strong>Moderator</strong>, bila diberi akses oleh Administrator, memakai aplikasi yang sama di PC-nya sendiri untuk melihat statistik, estimasi pendapatan, dan komentar, serta membalas komentar. Moderator tidak dapat menghubungkan atau memutus channel.</li>
       </ul>
-      <p>Statistik, estimasi pendapatan, komentar, dan token tidak dikirim ke server milik aplikasi. Satu-satunya penampung yang dipakai adalah untuk catatan kerja Moderator (lihat bagian di bawah). Aplikasi berkomunikasi dengan layanan Google untuk login, mengambil data, dan mengirim balasan. Administrator dapat menyampaikan statistik channel kepada pemilik channel tersebut.</p>
+      <p>Statistik, estimasi pendapatan, komentar, dan token tidak dikirim ke server milik aplikasi. Penampung milik Administrator hanya dipakai untuk catatan kerja Moderator dan berkas pembaruan aplikasi (lihat bagian di bawah). Aplikasi berkomunikasi dengan layanan Google untuk login, mengambil data, dan mengirim balasan. Administrator dapat menyampaikan statistik channel kepada pemilik channel tersebut.</p>
 
       <h2>Catatan kerja Moderator</h2>
       <p>Bila akses Moderator dipakai, aplikasi Moderator mencatat waktu masuk dan keluar, channel, jenis pekerjaan, dan ID komentar yang dibalas, <strong>tanpa isi komentar dan tanpa token</strong>. Catatan ini dikirim ke PC Administrator, agar Administrator dapat melihat laporan kerja.</p>
       <p><strong>Cara catatan dikirim.</strong> Catatan dikunci (dienkripsi) di PC Moderator, lalu disimpan di layanan <strong>Cloudflare</strong> dalam akun milik Administrator sampai diambil PC Administrator. Kunci untuk membukanya tidak disimpan di Cloudflare. Selain isi yang terkunci, Cloudflare menerima tanggal catatan, kode acak PC Moderator, ukuran dan waktu kiriman, sidik satu arah kunci akses, serta alamat IP kedua PC. Pemrosesan oleh Cloudflare mengikuti <a href="https://www.cloudflare.com/privacypolicy/">Kebijakan Privasi Cloudflare</a>, dan data dapat diproses atau disimpan di luar Indonesia. Hanya kunci milik Moderator yang dapat mengirim catatan, dan hanya kunci milik Administrator yang dapat membacanya.</p>
       <p>Aplikasi Moderator juga menghitung <strong>Waktu Aktif di Lumbuang Ameh</strong>: lama Moderator benar-benar memakai aplikasi. Waktu hanya berjalan saat jendela aplikasi aktif di depan dan ada gerakan mouse, gulir, klik, atau ketikan di dalam aplikasi; diam lebih dari 5 menit hanya dihitung 5 menit, dan jendela yang diperkecil, ditinggal ke aplikasi lain, atau layar yang terkunci menghentikan hitungan. Yang disimpan hanya total waktu per hari per channel. Gerakan mouse, tombol yang ditekan, isi ketikan, dan riwayat interaksi rinci tidak direkam. Moderator dapat melihat waktu aktifnya sendiri di aplikasi, dan angka ini ikut catatan kerja ke Administrator.</p>
       <p>Pemilik channel hanya menerima angka untuk channel-nya sendiri. Laporan PDF dapat memuat jumlah komentar yang dibalas, Waktu Aktif di Lumbuang Ameh, dan jumlah hari aktif Moderator pada periode laporan; Administrator dapat membuat laporan tanpa bagian ini. Pemilik channel tidak menerima jam masuk dan keluar, rincian pekerjaan, atau ID komentar. Angka ini dihitung aplikasi, bukan dari YouTube.</p>
+
+      <h2>Pembaruan aplikasi</h2>
+      <p>Saat dibuka dan tiap jam selama dipakai, aplikasi memeriksa apakah ada versi baru di penampung milik Administrator di <strong>Cloudflare</strong>, dan mengunduhnya hanya bila pengguna menekan tombol Perbarui. Permintaan ini tidak memuat data channel, data YouTube, token izin, atau catatan kerja. Cloudflare menerima alamat IP PC, waktu permintaan, nomor versi yang diunduh, dan kunci unduh aplikasi, dan memprosesnya menurut <a href="https://www.cloudflare.com/privacypolicy/">Kebijakan Privasi Cloudflare</a>, yang dapat berlangsung di luar Indonesia.</p>
 
       <h2>Penyimpanan di perangkat</h2>
       <p>Aplikasi menyimpan data di perangkat tempatnya berjalan, dan tidak memakai cookie atau iklan pihak ketiga.</p>
