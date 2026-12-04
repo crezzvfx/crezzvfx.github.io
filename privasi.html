@@ -17,8 +17,11 @@
 
     <main>
       <h1>Kebijakan Privasi</h1>
-      <p class="tanggal">Diperbarui 30 November 2026</p>
+      <p class="tanggal">Diperbarui 4 Desember 2026</p>
       <p>Kebijakan ini menjelaskan cara aplikasi desktop Lumbuang Ameh memakai data channel YouTube. Aplikasi ini dipakai secara internal oleh pengelola channel atas izin pemilik channel: Administrator, dan Moderator yang ditunjuk Administrator untuk membalas komentar.</p>
+      <p>Versi 4 Desember 2026 menambahkan Leader Board: aplikasi membaca playlist chart publik YouTube untuk Indonesia (milik channel YouTube Music Global Charts) dan menampilkan posisi artis yang dipantau, apa adanya dari YouTube. Yang disimpan hanya isi terakhir tiap playlist (posisi, ID dan judul video, serta ID dan nama channel pengunggah, dan alamat gambar thumbnail video), tanpa riwayat posisi. Gambar thumbnail hanya ditampilkan, tidak disimpan di disk. Izin Google yang dipakai tidak berubah.</p>
+      <p>Versi 3 Desember 2026 menambahkan CTR per sumber: dari laporan YouTube yang sama dengan impressions dan CTR thumbnail, aplikasi menyimpan tayangan dan CTR thumbnail per video per hari menurut jenis sumber tayangan (misalnya playlist, video yang disarankan, atau pencarian YouTube), untuk membandingkan satu pekan dengan pekan sebelumnya di channel yang sama. Kata pencarian, sistem operasi, dan perangkat penonton tidak disimpan. Izin Google yang dipakai tidak berubah.</p>
+      <p>Versi 1 Desember 2026 memperpanjang masa simpan impressions dan CTR thumbnail dari 180 menjadi 190 hari, supaya perbandingan 90 hari dengan 90 hari sebelumnya bisa lengkap. Data yang diambil dan izin Google yang dipakai tidak berubah.</p>
       <p>Pembaruan ketiga 30 November 2026 menambahkan Rilisan Terbaru: aplikasi membaca daftar unggahan channel dan penayangan terlibat harian beberapa video musik, untuk membandingkan rilisan terbaru dengan rilisan sebelumnya di channel yang sama. Izin Google yang dipakai tidak berubah.</p>
       <p>Pembaruan kedua 30 November 2026 menambahkan status dan riwayat pemakaian aplikasi Moderator: keadaan dan versi aplikasi, sambungan yang terputus, serta menu yang dibuka (lihat bagian Catatan kerja Moderator). Cara aplikasi mengambil dan memakai data YouTube tidak berubah.</p>
       <p>Versi 30 November 2026 menambahkan pembaruan aplikasi: aplikasi memeriksa versi baru lewat penampung di Cloudflare. Cara aplikasi mengambil dan memakai data YouTube tidak berubah.</p>
@@ -36,7 +39,7 @@
       <p>Aplikasi meminta empat izin:</p>
       <ul>
         <li><code>youtube.readonly</code>: nama dan ID channel, jumlah total views, subscriber, dan video, serta judul dan tanggal terbit video.</li>
-        <li><code>yt-analytics.readonly</code>: statistik harian channel dan statistik per video, seperti views, watch time, rata-rata durasi tonton, likes, jumlah komentar, jumlah share, dan perubahan subscriber. Juga impressions dan CTR thumbnail per video, serta ringkasan asal penonton (untuk periode terakhir dan periode sebelumnya, supaya perubahannya bisa dibandingkan, juga untuk beberapa video yang tampil di Ringkasan), negara, jenis konten, dan persentase usia dan gender penonton yang login. Ringkasan ini berasal dari YouTube dan tidak memuat data per orang.</li>
+        <li><code>yt-analytics.readonly</code>: statistik harian channel dan statistik per video, seperti views, watch time, rata-rata durasi tonton, likes, jumlah komentar, jumlah share, dan perubahan subscriber, serta berapa kali video ditambahkan ke dan dihapus dari playlist. Juga impressions dan CTR thumbnail per video, serta ringkasan asal penonton (untuk periode terakhir dan periode sebelumnya, supaya perubahannya bisa dibandingkan, juga untuk beberapa video yang tampil di Ringkasan), negara, jenis konten, dan persentase usia dan gender penonton yang login. Ringkasan ini berasal dari YouTube dan tidak memuat data per orang.</li>
         <li><code>yt-analytics-monetary.readonly</code>: estimasi pendapatan channel dan video.</li>
         <li><code>youtube.force-ssl</code>: untuk membaca komentar di video channel dan mengirim balasan atas nama channel. Data komentar yang dibaca adalah isi komentar, nama tampilan dan ID channel penulisnya, waktu, video tempat komentar ditulis, dan siapa yang sudah membalas.</li>
       </ul>
@@ -92,9 +95,11 @@
       <ul>
         <li>Catatan statistik publik per menit: dihapus setelah 7 hari.</li>
         <li>Judul dan statistik video yang tidak diperbarui: dihapus setelah 30 hari.</li>
+        <li>Isi playlist chart Leader Board: diganti setiap pembaruan, dan dihapus setelah 30 hari tidak diperbarui. Tidak masuk laporan PDF atau cadangan.</li>
         <li>Data Rilisan Terbaru (ID, judul, tanggal terbit, dan penayangan terlibat harian paling banyak enam MV per channel): dihapus setelah 30 hari tidak diperbarui, atau saat channel diputuskan. Tidak masuk laporan PDF atau cadangan.</li>
         <li>Ringkasan asal penonton (termasuk periode sebelumnya dan per video), negara, jenis konten, usia, dan gender yang tidak diperbarui: dihapus setelah 30 hari.</li>
-        <li>Impressions dan CTR thumbnail per video per hari: dihapus setelah 180 hari.</li>
+        <li>Impressions dan CTR thumbnail per video per hari: dihapus setelah 190 hari.</li>
+        <li>Impressions dan CTR thumbnail per video per hari menurut jenis sumber tayangan: dihapus setelah 190 hari atau saat channel diputuskan. Tidak masuk laporan PDF maupun cadangan.</li>
         <li>Komentar, nama penulis, dan judul video di daftar komentar yang tidak diperbarui: dihapus setelah 30 hari.</li>
         <li>Teks balasan yang dikirim lewat aplikasi dan ID komentarnya: dihapus setelah 30 hari. Waktu dan jumlah balasan tetap disimpan.</li>
         <li>ID komentar di catatan kerja Moderator: dihapus setelah 30 hari, atau saat channel diputuskan. Waktu dan jumlah pekerjaan tetap disimpan.</li>
